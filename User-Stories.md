@@ -42,33 +42,54 @@
 
 ### Create Order
 
-* As a logged in user, I want to be able to add books to my order.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in _or_ logged out user, I want to be able to add books to my order.
+  * When I'm on the `/books/:bookId` page:
+    * I can add a book to my new order.
 
-### Viewing FauxTweets
+### Viewing Orders
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in _or_ logged out user, I want to be able to view a selection of all the books in my cart.
+  * When I'm on the `/checkout` page:
+    * I can view the books in my cart.
+     
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+### Updating Orders
 
-### Updating FauxTweets
+* As a logged in user  _or_ logged out user, I want to be able to edit the quantity of a book with a + or - button
+  * When I'm on the `/checkout` page:
+    * I can click "+" or "-" to make permanent changes to Orders.
+      * So that I can add a book to my cart.
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+### Deleting Orders
 
-### Deleting FauxTweets
+* As a logged in user  _or_ logged out user , I want to be able to delete my books from my order by clicking a Delete button associated with the order in my cart.
+  * When I'm on the `/checkout` page:
+    * I can click "Delete" to permanently delete a book from my cart.
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+## Reviews
+
+### Create Review
+
+* As a logged in user, I want to be able to add a review for a book i bought.
+  * When I'm on the `/books/:bookId` page:
+    * I can add a review for a book .
+
+### Viewing Reviews
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of all the reviews for a book.
+  * When I'm on the `/books/:bookId` page:
+    * I can view the reviews for a book.
+     
+
+### Updating Reviews
+
+* As a logged in user , I want to be able to edit the reviews i made for a book
+  * When I'm on the `/books/:bookId` page:
+    * I can click "Edit" button to make permanent changes to my Review.
+
+
+### Deleting Reviews
+
+* As a logged in user , I want to be able to delete my reviews for a book .
+  * When I'm on the `/books/:bookId` page:
+    * I can click "Delete" to permanently delete a review for a book.
